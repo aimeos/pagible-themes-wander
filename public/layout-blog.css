@@ -4,13 +4,22 @@
  */
 
 main .cms-content {
-    max-width: 1080px;
-    margin: auto;
     padding-block: 1rem clamp(4rem, 8vw, 6rem);
 }
 
 main .cms-content > div {
+    max-width: 1080px;
+    margin-inline: auto;
     padding-inline: 1rem;
+}
+
+main .cms-content > div.cta {
+    max-width: none;
+    padding-block: clamp(4.5rem, 9vw, 7.5rem);
+}
+
+main .cms-content > div.cta:last-child {
+    margin-bottom: calc(-1 * clamp(4rem, 8vw, 6rem));
 }
 
 main .cms-content > * + * {
